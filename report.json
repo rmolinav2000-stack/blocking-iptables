@@ -1,0 +1,1 @@
+{"iptables":["DROP       icmp --  192.168.50.13        anywhere             icmp echo-request","DROP       icmp --  anywhere             anywhere             icmp echo-request","ACCEPT     icmp --  192.168.50.13        anywhere             icmp echo-request"]}
